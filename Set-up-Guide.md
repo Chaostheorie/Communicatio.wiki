@@ -4,8 +4,8 @@ After you have installed this you need pip3 to install the dependencies for the 
 Note: if you have a problem with dependencies you must run each modul at once  
 <br>After this step you must setup [Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/deb.html) for your system. 
 <br>Note: You need to start elasticsearch and not only install it
-<br>Run the main.py and after it runs without errors interrupt it.
+<br>Run the main.py.
 <br>`python3 main.py`
-<br>Run the set_up.py
-<br>`python3 set_up.py`
-<br>and after that again the main.py and have fun. 
+<br>You are now ready but if you let this server run online change the password of the admin user and the session key. 
+<br>Troubleshooting:
+<br>- Sometimes the database is not created and sqlite3 can't find it. In this Case it's enough to create a blanc file with the name. Example for most Linux Distributions:<br>`ţouch /locationoftheapp/Communicatio/app/static/database/VKS_main.sqlite`
